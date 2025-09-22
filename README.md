@@ -1,15 +1,13 @@
-# Hi there 👋
+### **Hi there** 👋
 # 🔮 About Me:
-Just a frontend developer using React.js 💻<br>
-Also develop bots in Python 👾<br><br>
-I'm currently learning Vue.js! 📖
+### Just a frontend developer using React.js 💻<br>
+#### Also develop bots in Python 👾<br><br>
+### I'm currently learning Vue.js! 📖
 
 # 🎬 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=H1xl&theme=react&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=H1xl&theme=react&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=H1xl&theme=react&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
----
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=H1xl&theme=react&hide_border=true&include_all_commits=false&count_private=false&layout=compact)<br/>
 [![](https://visitcount.itsvg.in/api?id=H1xl&icon=5&color=9)](https://visitcount.itsvg.in)
 # 🔧 Tech Stack:
 
